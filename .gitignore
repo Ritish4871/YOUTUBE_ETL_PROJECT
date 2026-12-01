@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated pipeline outputs
+outputs/*.db
+outputs/*.sqlite
+outputs/*.csv
+outputs/*.log
+data/processed/*.csv
+data/rejected/*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

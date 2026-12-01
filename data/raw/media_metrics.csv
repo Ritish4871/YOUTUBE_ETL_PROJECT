@@ -1,0 +1,25 @@
+snapshot_date,video_id,title,channel,category,country,views,likes,comments
+2026-11-28,V001,Weekend Football Highlights,PlayZone,Sports,IN,125000,8400,620
+2026-11-28,V002,Quick Pasta Recipe,DailyBites,Food,IN,86000,5900,310
+2026-11-28,V003,AI Tools for Students,TechSimplified,Education,IN,143000,11200,980
+2026-11-28,V004,Top 10 Travel Places,TravelWindow,Travel,IN,97000,7100,450
+2026-11-28,V005,New Smartphone Review,GadgetDesk,Technology,IN,181000,14500,1320
+2026-11-28,V006,Morning Yoga Routine,FitDaily,Health,IN,54000,4200,180
+2026-11-29,V001,Weekend Football Highlights,PlayZone,Sports,IN,151000,10100,740
+2026-11-29,V002,Quick Pasta Recipe,DailyBites,Food,IN,92000,6300,355
+2026-11-29,V003,AI Tools for Students,TechSimplified,Education,IN,169000,13100,1100
+2026-11-29,V004,Top 10 Travel Places,TravelWindow,Travel,IN,109000,7900,510
+2026-11-29,V005,New Smartphone Review,GadgetDesk,Technology,IN,205000,16100,1490
+2026-11-29,V006,Morning Yoga Routine,FitDaily,Health,IN,61000,4700,205
+2026-11-30,V001,Weekend Football Highlights,PlayZone,Sports,IN,176000,11900,860
+2026-11-30,V002,Quick Pasta Recipe,DailyBites,Food,IN,101000,6900,390
+2026-11-30,V003,AI Tools for Students,TechSimplified,Education,IN,192000,14900,1280
+2026-11-30,V004,Top 10 Travel Places,TravelWindow,Travel,IN,121000,8700,565
+2026-11-30,V005,New Smartphone Review,GadgetDesk,Technology,IN,231000,18200,1710
+2026-11-30,V006,Morning Yoga Routine,FitDaily,Health,IN,69000,,230
+2026-11-30,V007,Music Festival Recap,SoundStories,Entertainment,IN,132000,9800,710
+2026-11-30,V008,Home Science Experiments,CuriousLab,Education,IN,76000,6200,480
+2026-11-30,V008,Home Science Experiments Updated,CuriousLab,Education,IN,78000,6400,495
+not-a-date,V009,Invalid Date Example,TestChannel,News,IN,5000,200,10
+2026-11-30,,Missing ID Example,TestChannel,News,IN,4500,180,8
+2026-11-30,V010,Negative Views Example,TestChannel,News,IN,-20,2,1
